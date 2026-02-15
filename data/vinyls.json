@@ -1,0 +1,74 @@
+[
+  {
+    "id": "1",
+    "artist": "Pink Floyd",
+    "title": "The Dark Side of the Moon",
+    "year": 1973,
+    "genre": "Rock",
+    "coverUrl": "https://placehold.co/400x400/1a1a2e/FFF?text=Dark+Side",
+    "addedAt": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "2",
+    "artist": "Miles Davis",
+    "title": "Kind of Blue",
+    "year": 1959,
+    "genre": "Jazz",
+    "coverUrl": "https://placehold.co/400x400/1a1a2e/FFF?text=Kind+of+Blue",
+    "addedAt": "2024-02-20T14:30:00Z"
+  },
+  {
+    "id": "3",
+    "artist": "Daft Punk",
+    "title": "Discovery",
+    "year": 2001,
+    "genre": "Electronic",
+    "coverUrl": "https://placehold.co/400x400/1a1a2e/FFF?text=Discovery",
+    "addedAt": "2024-03-10T09:15:00Z"
+  },
+  {
+    "id": "4",
+    "artist": "Kendrick Lamar",
+    "title": "To Pimp a Butterfly",
+    "year": 2015,
+    "genre": "Hip-Hop",
+    "coverUrl": "https://placehold.co/400x400/1a1a2e/FFF?text=TPAB",
+    "addedAt": "2024-04-05T16:45:00Z"
+  },
+  {
+    "id": "5",
+    "artist": "Led Zeppelin",
+    "title": "IV",
+    "year": 1971,
+    "genre": "Rock",
+    "coverUrl": "https://placehold.co/400x400/1a1a2e/FFF?text=LZ+IV",
+    "addedAt": "2024-05-12T11:20:00Z"
+  },
+  {
+    "id": "6",
+    "artist": "Amy Winehouse",
+    "title": "Back to Black",
+    "year": 2006,
+    "genre": "Soul",
+    "coverUrl": "https://placehold.co/400x400/1a1a2e/FFF?text=Back+to+Black",
+    "addedAt": "2024-06-18T13:00:00Z"
+  },
+  {
+    "id": "7",
+    "artist": "The Beatles",
+    "title": "Abbey Road",
+    "year": 1969,
+    "genre": "Rock",
+    "coverUrl": "https://placehold.co/400x400/1a1a2e/FFF?text=Abbey+Road",
+    "addedAt": "2024-07-22T10:30:00Z"
+  },
+  {
+    "id": "8",
+    "artist": "Prince",
+    "title": "Purple Rain",
+    "year": 1984,
+    "genre": "R&B",
+    "coverUrl": "https://placehold.co/400x400/1a1a2e/FFF?text=Purple+Rain",
+    "addedAt": "2024-08-14T15:10:00Z"
+  }
+]
